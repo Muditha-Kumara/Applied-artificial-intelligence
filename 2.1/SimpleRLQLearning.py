@@ -117,6 +117,9 @@ class QLearningCore:
             nc = max(c-1, 0)
 
         ns = self.rc_to_state(nr, nc)
+        if (nr, nc) in BARRIER_CELLS:
+            nr, nc = r, c
+            ns = self.rc_to_state(nr, nc)
         if self.is_goal(nr, nc):
             rew = REWARD_GOAL
             done = True

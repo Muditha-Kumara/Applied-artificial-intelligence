@@ -1,0 +1,495 @@
+station_id,station_name,postal_code,operator,modified_at,evse_count,connector_count,has_coordinates
+FI-HLN-639077899636713660,Salmisaaren voimalaitos,,Helen Oy,2026-09-05 05:12:24.920000+00:00,2,2,True
+FI-HLN-639077883639583946,Hesburger Pukinmäki,,Helen Oy,2026-09-17 05:17:32.095000+00:00,6,6,True
+FI-HLN-639077905415672374,Vuosaaren Urheilutalo,,Helen Oy,2026-11-04 06:03:00.352000+00:00,6,6,True
+FI-HLN-639077889664138098,Lintulahdenkatu,,Helen Oy,2026-11-04 06:03:00.352000+00:00,4,4,True
+FI-HLN-639077894696894619,Palkkatilanportti,,Helen Oy,2026-11-04 06:03:00.352000+00:00,2,2,True
+FI-HLN-639077887133796052,Käpyläntie,,Helen Oy,2026-11-04 06:03:00.352000+00:00,4,4,True
+FI-HLN-639077886164155515,Josafatinkatu,,Helen Oy,2026-11-04 06:03:00.352000+00:00,4,4,True
+FI-HLN-639077900956748059,Suvilahti,00540,Helen Oy,2026-11-04 06:03:00.352000+00:00,4,4,True
+FI-HLN-639077884701600510,Hietalahden tori,,Helen Oy,2026-11-04 06:03:00.352000+00:00,8,8,True
+FI-HLN-639077903877695926,Urheilukatu,,Helen Oy,2026-11-04 06:03:00.352000+00:00,2,2,True
+FI-HLN-639077888447350932,Kuortaneenkatu,,Helen Oy,2026-11-04 06:03:00.352000+00:00,4,4,True
+FI-HLN-639077888370116147,Kumpulan Kampus,,Helen Oy,2026-11-04 06:03:00.352000+00:00,4,4,True
+FI-HLN-639077891847239070,Mosaiikkitori,,Helen Oy,2026-11-04 06:03:00.352000+00:00,6,6,True
+FI-HLN-639077893674874047,Oulunkylä ylä,,Helen Oy,2026-11-04 06:03:00.352000+00:00,4,4,True
+FI-HLN-639077905311019350,Vuosaaren jäähalli,,Helen Oy,2026-11-04 06:03:00.352000+00:00,4,4,True
+FI-HLN-639077890057344460,Malmin kirkko,,Helen Oy,2026-11-04 06:03:00.352000+00:00,2,2,True
+FI-HLN-639077903470003802,Työpajankatu 2,,Helen Oy,2026-11-04 06:03:00.352000+00:00,2,2,True
+FI-HLN-639077901836144846,Taxi Mosaiikkitori,,Helen Oy,2026-11-04 06:03:00.757000+00:00,4,4,True
+FI-HLN-639077898380264278,Rauhankatu,,Helen Oy,2026-11-07 05:57:28.466000+00:00,4,4,True
+FI-HLN-639077895848952706,Pitäjänmäen liikuntapuisto,,Helen Oy,2026-11-07 05:57:28.466000+00:00,4,4,True
+FI-HLN-639077892353765899,Mustikkamaan liikuntapuisto,,Helen Oy,2026-11-14 05:42:05.610000+00:00,4,4,True
+687,Messukeskus,00520,Wattery,2026-11-17 08:32:32.041000+00:00,4,4,True
+625,Kiinteistö Oy Sturenportti,00510,Evenli Oy,2026-11-19 05:00:22.058000+00:00,4,4,True
+FI-HLN-639077881022327919,Helsingin jäähalli eteläinen,,Helen Oy,2026-11-19 05:47:02.540000+00:00,8,8,True
+FI-HLN-639077881243737461,Helsingin jäähalli pohjoinen,,Helen Oy,2026-11-19 05:47:02.540000+00:00,4,4,True
+346942,Charger integration testing,00180,Onboarding team testing,2026-12-01 05:16:18.221000+00:00,1,1,True
+268104,Eteläranta,00100,Virta Global Finland,2026-12-01 05:17:06.976000+00:00,2,2,True
+270769,Tallberginkatu 4,00180,Virta Global Finland,2026-12-01 05:17:06.976000+00:00,4,4,True
+299847,Käsityöläisentie 27,00750,Virta Global Finland,2026-12-01 05:17:06.976000+00:00,6,6,True
+302751,DEMO SHOW Fleet Pool1,00150,Virta Global Finland,2026-12-01 05:17:06.976000+00:00,5,5,True
+304942,Jakomäentie 10,00770,Virta Global Finland,2026-12-01 05:17:06.976000+00:00,6,6,True
+275409,Salmisaarenranta 7,00180,Virta Global Finland,2026-12-01 05:17:06.976000+00:00,4,4,True
+282310,Virta Eve Double,00630,Virta Global Finland,2026-12-01 05:17:06.976000+00:00,6,6,True
+289377,Gunillantie 3,00870,Virta Global Finland,2026-12-01 05:17:06.976000+00:00,6,6,True
+206043,Hemsö Oikeustalo julkinen lataus,00180,Virta Global Finland,2026-12-01 05:17:49.875000+00:00,5,5,True
+85553,As Oy Helsingin Eiran Helmi,00180,Virta Global Finland,2026-12-01 05:19:05.294000+00:00,13,13,True
+42325,Sowmya Test Station,UNKNOWN,Virta Global Finland,2026-12-01 05:19:38.526000+00:00,2,3,True
+59544,Scania Suomi Oy,00390,Virta Global Finland,2026-12-01 05:19:38.526000+00:00,2,2,True
+67422,AP 20 - ID 40070,00920,Virta Global Finland,2026-12-01 05:19:38.526000+00:00,8,8,True
+54696,AP XX - ID 40241,00730,Virta Global Finland,2026-12-01 05:19:38.526000+00:00,5,5,True
+53634,AP 74 - ID 30631,00720,Virta Global Finland,2026-12-01 05:19:38.526000+00:00,5,5,True
+52589,Virta Eve Mini Stock,00950,Virta Global Finland,2026-12-01 05:19:38.526000+00:00,5,5,True
+46526,AP XX - ID 30073,00770,Virta Global Finland,2026-12-01 05:19:38.526000+00:00,5,5,True
+14672,Rantatie Kasvu Business Park sisäpiha,00580,Virta Global Finland,2026-12-01 05:19:38.526000+00:00,6,6,True
+1085,Virta event CPs 2,00180,Virta Global Finland,2026-12-01 05:20:07.545000+00:00,2,2,True
+3270,Lindström Sisäpiha,00580,Virta Global Finland,2026-12-01 05:20:12.498000+00:00,4,4,True
+4426,9833 Työpajankatu 13,UNKNOWN,Virta Global Finland,2026-12-01 05:20:12.498000+00:00,6,6,True
+8531,Etola Kiinteistöt,UNKNOWN,Virta Global Finland,2026-12-01 05:20:12.498000+00:00,2,2,True
+2071,Suvilahti,00540,Virta Global Finland,2026-12-01 05:20:12.498000+00:00,2,2,True
+3256,Hermannin Rantatie,00580,Virta Global Finland,2026-12-01 05:20:12.498000+00:00,5,5,True
+8571,16483 Kuusikkotie 4,00630,Virta Global Finland,2026-12-01 05:20:12.498000+00:00,2,2,True
+FI-HLN-639077901705248385,Taxi Messukeskus,,Helen Oy,2026-12-01 05:42:01.186000+00:00,2,2,True
+FI-HLN-639077893138538687,Olympiastadion,,Helen Oy,2026-12-01 05:42:01.186000+00:00,2,2,True
+FI-HLN-639077878975643460,Columbus,,Helen Oy,2026-12-01 05:42:01.186000+00:00,2,2,True
+11,Wolttinen HQ,00510,Wolttinen,2026-12-01 07:41:48.621000+00:00,7,7,True
+257,Vesirattaantie,00920,Wolttinen,2026-12-02 05:57:50.308000+00:00,2,2,True
+164470,hamidAdmin,3213213211,Virta,2026-12-10 02:00:54.115000+00:00,1,1,True
+39718,Sowmya Test Station,00350,Virta Global Finland,2026-12-10 02:01:29.718000+00:00,2,2,True
+339180,Virta Testi laturi Niki,00001,Virta Global Finland,2026-12-10 02:01:46.843000+00:00,1,1,True
+345157,Työväenopiston opistotalo,00530,Virta Global Finland,2026-12-10 02:01:59.442000+00:00,1,1,True
+80223,Asuinkiinteistö Alppikatu 3,00530,Virta Global Finland,2026-12-10 02:02:36.867000+00:00,2,2,True
+337826,"Siltasaarenkatu 3-5, IAU",00530,Virta Global Finland,2026-12-10 02:03:08.362000+00:00,1,1,True
+58917,Ramirent - Vieraat,00740,Virta Global Finland,2026-12-10 02:03:23.354000+00:00,2,2,True
+c2819b49-ab71-452b-a2be-ba2843c4df46,Hiomotie 8,00380,eParking,2026-12-10 05:02:18.166000+00:00,6,6,True
+345006,P-Saukonlaituri CHAdeMO 25kW,00220,Virta Global Finland,2026-12-10 11:51:50.493000+00:00,2,2,True
+163112,Supercell Wood City Guest Parking,00180,Virta Global Finland,2026-12-10 15:27:06.357000+00:00,5,5,True
+316712,Ristipellontie 25,00390,Virta Global Finland,2026-12-10 16:05:04.200000+00:00,1,1,True
+229122,Rokkiparkki CHAdeMO 25kW,00220,Virta Global Finland,2026-12-10 23:11:04.778000+00:00,2,2,True
+273151,Kuortaneenkatu 7,00520,Virta Global Finland,2026-12-10 23:16:46.367000+00:00,4,4,True
+338107,Roihuvuoren kirjasto ja hammashoitola,00820,Virta Global Finland,2026-12-11 05:47:47.965000+00:00,2,2,True
+200922,As Oy Helsingin Leonkatu 21,00540,Virta Global Finland,2026-12-11 05:49:49.178000+00:00,5,5,True
+297733,KOy Sörnäisten rantatie 23(parkkihalli vieraat),00500,Virta Global Finland,2026-12-11 13:59:54.261000+00:00,1,1,True
+79045,Energiatalo - ID 44184,00710,Virta Global Finland,2026-12-11 14:38:52.278000+00:00,5,5,True
+324212,KOy Helsingin Valimotie 17-19 Ulkolatauspaikat,00380,Virta Global Finland,2026-12-11 19:19:00.848000+00:00,8,8,True
+313448,KOy Suomen Lääkäritalo,00500,Virta Global Finland,2026-12-12 05:32:06.305000+00:00,5,5,True
+271294,Valimo Park vieraspaikat,00380,Virta Global Finland,2026-12-12 05:32:48.692000+00:00,2,2,True
+75795,Home Hotel Jugend Lönnrotinkatu 27,00180,Virta Global Finland,2026-12-12 05:34:56.653000+00:00,4,4,True
+78979,As Oy Helsingin Hiihtäjäntien Huippu,00810,Virta Global Finland,2026-12-12 12:50:13.480000+00:00,4,4,True
+324503,KOy Herttoniemen Arvokiinteistö,00810,Virta Global Finland,2026-12-12 14:47:02.896000+00:00,2,2,True
+296430,C-laituri sidosryhmät,00980,Virta Global Finland,2026-12-12 20:37:34.602000+00:00,4,4,True
+336473,P-Atlas 7 krs.,00220,Virta Global Finland,2026-12-12 21:30:02.525000+00:00,7,7,True
+330125,KOy Helsingin Lepakko Vieraspaikat,00180,Virta Global Finland,2026-12-13 02:35:10.484000+00:00,4,4,True
+76fc0a1da93be1ef3464d617150457b0,Taxi Harjutori,00500,Plugit Finland Oy,2026-12-13 05:02:46.374000+00:00,2,2,True
+14168f3f8ae5e31b30b43e6805e7ddc4,Taxi Museokatu,00100,Plugit Finland Oy,2026-12-13 05:02:46.374000+00:00,2,2,True
+77ab8bdf550cdc75f4147ee76558becc,Kuortaneenkatu,00520,Plugit Finland Oy,2026-12-13 05:03:01.949000+00:00,2,2,True
+dab22dd0f7a85d925e77299ea0d7b565,Museokatu 27,00100,Plugit Finland Oy,2026-12-13 05:03:01.949000+00:00,2,2,True
+7ebfde8722a94d01c53aef1e024bc14f,Eläintarhan urheilukenttä,00250,Plugit Finland Oy,2026-12-13 05:03:11.374000+00:00,4,4,True
+f23e8de5d5aff7c312e2d56232151884,Mosaiikkitori,00980,Plugit Finland Oy,2026-12-13 05:03:11.374000+00:00,6,6,True
+38a81bbe9b1be0e5c33f786a8f8771f4,Prisma Malmi,00700,Plugit Finland Oy,2026-12-13 05:03:11.374000+00:00,2,2,True
+65fd6655cdab8fd00405a90cc4ca81c2,Pukinmäki liityntäpysäköinti,00720,Plugit Finland Oy,2026-12-13 05:03:11.374000+00:00,2,2,True
+8357d78ca1c798991222a5d17a2dc2f9,Kauppakeskus Itäkeskus,00930,Plugit Finland Oy,2026-12-13 05:03:11.374000+00:00,10,10,True
+476eede2a7113d94e245b1c7bd39cc12,Taxi Mosaiikkitori,00980,Plugit Finland Oy,2026-12-13 05:03:11.374000+00:00,4,4,True
+cfc803eab09aa6500a0b7651179789da,Koy Vuosaaren Rahtarinpuisto,00980,Plugit Finland Oy,2026-12-13 05:03:20.669000+00:00,2,2,True
+09e1efaddd15d5ae9e9102079de64707,Akavatalo vieraspaikat autohalli,00520,Plugit Finland Oy,2026-12-13 05:03:35.058000+00:00,3,3,True
+2311105f918624907ca897ab6e35e6df,Kumpula/Exactum,00560,Plugit Finland Oy,2026-12-13 05:03:35.058000+00:00,2,2,True
+74bee896bfd1852967ae2f810c9e019f,K-Rauta Malmi,00700,K Auto Oy,2026-12-13 05:16:36.523000+00:00,4,4,True
+a131fca0-a650-4d5c-a915-2c8a7053fe4a,Sturenkatu 21,00510,eParking,2026-12-13 05:17:44.783000+00:00,4,4,True
+315482,Suursuon virastotalo (Suvi),00630,Virta Global Finland,2026-12-13 05:20:01.239000+00:00,4,4,True
+208997,Asunto Oy Helsingin Kollikallio,00240,Virta Global Finland,2026-12-13 05:45:59.434000+00:00,2,2,True
+335712,Helsingin Uusi yhteiskoulu Oy,00710,Virta Global Finland,2026-12-13 05:47:50.282000+00:00,1,1,True
+271073,As Oy Välimerenkatu 8,00220,Helen,2026-12-13 05:48:24.364000+00:00,5,5,True
+259223,Virta Eve Double Stock,00430,Virta Global Finland,2026-12-13 05:48:53.687000+00:00,6,6,True
+147492,Telakkaranta Julkinen DC - ID 20628,00150,Virta Global Finland,2026-12-13 11:44:16.585000+00:00,2,4,True
+68334,RUSH Helsinki 2,00380,Virta Global Finland,2026-12-13 13:46:44.343000+00:00,1,1,True
+79371,MotorCenter Konala,00390,Virta Global Finland,2026-12-13 15:21:44.536000+00:00,6,6,True
+81081,Katajanokan terminaali 58519,00160,Virta Global Finland,2026-12-13 16:14:09.568000+00:00,2,2,True
+9047,KOY Konalaterra Private,00390,Virta Global Finland,2026-12-13 16:28:56.429000+00:00,2,2,True
+68335,RUSH Helsinki,00380,Virta Global Finland,2026-12-13 17:04:20.686000+00:00,1,1,True
+220882,Namika Areena,00660,Virta Global Finland,2026-12-13 19:01:59.417000+00:00,4,4,True
+129878,Olympiaterminaali,00140,Virta Global Finland,2026-12-13 19:05:57.504000+00:00,2,2,True
+286615,Pihlajamäen terveyskeskus,00710,Virta Global Finland,2026-12-13 20:04:56.239000+00:00,2,2,True
+236119,Nuorisojääkenttä Oy,00900,Virta Global Finland,2026-12-13 20:46:54.627000+00:00,4,4,True
+345956,Faast Motonet Roihupelto Helsinki,00880,Faast,2026-12-13 21:04:43.989000+00:00,4,4,True
+2117,KOy2 Julkinen latauspiste 6459,00330,Virta Global Finland,2026-12-13 22:04:48.615000+00:00,2,2,True
+314532,As Oy Vaapukkapiha (julkinen),00210,Virta Global Finland,2026-12-13 22:12:38.410000+00:00,2,2,True
+204692,Asuinkiinteistö Porthaninkatu 1,00530,Virta Global Finland,2026-12-13 22:25:58.586000+00:00,6,6,True
+331005,Faast Motonet Konala Helsinki,00390,Faast Charging Point,2026-12-14 01:35:46.168000+00:00,4,4,True
+266176,P-Atlas 8 Krs,00220,Virta Global Finland,2026-12-14 02:25:12.735000+00:00,7,7,True
+267121,Pikalaturit P2 oikea etuosa,00220,Virta Global Finland,2026-12-14 02:47:25.553000+00:00,8,8,True
+333192,Lataaminen sallittu ainoastaan Helsingin Satama Oy:n luvalla,00220,Virta Global Finland,2026-12-14 03:53:25.064000+00:00,2,2,True
+324502,KOy Pitsku,00380,Virta Global Finland,2026-12-14 04:18:09.587000+00:00,1,1,True
+249631,KOY Helsingin Tenholantie 10,00280,Virta Global Finland,2026-12-14 04:29:02.792000+00:00,6,6,True
+4861,10819 Fastighets Ab Arcadahallen,00580,Virta Global Finland,2026-12-14 04:35:19.386000+00:00,2,2,True
+70d5121e-0308-11f0-9e08-42010aa40043,Porsche Destination Charging Kalastajantorpan Tennisklubi - AC 2,00330,Porsche Sales & Marketplace,2026-12-14 05:00:43.253000+00:00,2,2,True
+685,Oltermannintie 8,00620,Wattery,2026-12-14 05:00:44.667000+00:00,2,2,True
+NO-AIM-639141678757305599,Höyläämötie 1,00380,Aimo Charge,2026-12-14 05:01:11.454000+00:00,4,4,True
+NO-AIM-639141767686183702,Valimotie 12,00380,Aimo Charge,2026-12-14 05:01:11.454000+00:00,10,10,True
+608374fd-a543-4bd2-aa92-4ba5dcfeff63,P-Maistraatti ylätaso nopea,00240,eParking,2026-12-14 05:01:44.795000+00:00,8,8,True
+4e6bee21-f51b-4832-a746-51bab67dffcc,P-Jarrumies nopea,00520,eParking,2026-12-14 05:01:44.795000+00:00,2,2,True
+bf22f4da-c90e-42d8-97f4-b846397de699,P-Hannanportti nopea,00240,eParking,2026-12-14 05:02:16.490000+00:00,2,2,True
+1b46b32e-244e-496e-b293-d85be88ff022,P-Asemapäällikkö nopea,00520,eParking,2026-12-14 05:02:16.490000+00:00,2,2,True
+803efda1-1f79-412a-a538-59a53ad15927,Ristipellontie 10,00390,eParking,2026-12-14 05:02:16.490000+00:00,2,2,True
+13f7cc7c-7fec-46c9-9fc8-104cd13735c5,Lääkärinkatu 8,00250,eParking,2026-12-14 05:10:14.683000+00:00,4,4,True
+e951d434f2320491acca04934cba9564,K-Supermarket Masi,00970,K Auto Oy,2026-12-14 05:15:44.035000+00:00,4,4,True
+f4b2b4c270e2834a52aa2979a8861ed0,K-Supermarket Pohjois-Haaga,00400,K Auto Oy,2026-12-14 05:15:44.035000+00:00,4,4,True
+7959f655db64560cf57687589d51fb66,K-Supermarket Viikki,00790,K Auto Oy,2026-12-14 05:15:44.035000+00:00,4,4,True
+08cfe8b00bc4f3289d6bc16022a60553,K-Supermarket Konala,00390,K Auto Oy,2026-12-14 05:16:10.655000+00:00,8,8,True
+3914bd54283d843be8db8ace25d9002e,K-Market Maununneva,00430,K Auto Oy,2026-12-14 05:16:10.655000+00:00,4,4,True
+5fadc626dc0989bf6b12a07ea23f0e64,Plugit K-Market Mellunmäki,00970,Plugit Finland Oy,2026-12-14 05:16:57.654000+00:00,4,4,True
+291c4e6ad2816b1526e1471846c59716,Herttoniemen jäähalli,00810,Plugit Finland Oy,2026-12-14 05:16:57.654000+00:00,6,6,True
+26e57992e3095da020f5a993297bbaf8,Lintulahdenkatu,00530,Plugit Finland Oy,2026-12-14 05:16:57.654000+00:00,4,4,True
+ef81ea1361adf1f92fdfa8a7c29bcd37,Taxi Ympyrätalo,00530,Plugit Finland Oy,2026-12-14 05:16:57.654000+00:00,2,2,True
+9a59d543fe74700172553a8b1384de24,Velodromi,00520,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,6,6,True
+b0098b294891ca0c2112f6791b9520bf,Vuosaari Golf,00980,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,4,4,True
+ece4c4f4c1befbfc6a853c4ea0a2d5b2,Lauttis,00200,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,4,4,True
+9af5740e83ce9b34fc193280d542dcb5,Käpylän liikuntapuisto,00610,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,4,4,True
+09ffb108727b6969975fe7dfc5f401e0,Vuosaaren jäähalli,00980,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,4,4,True
+b0d6d08f4860b603a190ea9d5e6838f4,Kulosaaren kenttä,00570,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,5,5,True
+3647e030b7b4790a1330eb413f802f87,Paloheinän jäähalli,00670,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,4,4,True
+0bc813c1697f4af8a1b8ab9dc679474f,Sähköttäjänpuisto,00520,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+f794404d23e45260db3c7bc3a31a502e,Paraistentie 12,00280,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+c9330423e3c13c84099939e0438dbeea,Itäkeskuksen uimahalli,00900,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+eabef497ceea8965d210d15359413569,Wallininkatu,00530,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+bea68090ce38cbca7c20000e99ace3cc,Pengerkatu 21,00500,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+adc17fa34b08b776a6c927ef32e05704,Työpajankatu 2,00580,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+870bf0259a710c2680de0f398fafadf1,Kotkankatu 2,00510,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+aa86b854030c46ea98ab0db740a99edc,Kivelänkatu 1,00260,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+8489ce457f482effb8147dc12c3be706,Fredrikinkatu 51-53,00100,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+745bcf968ebebff95781ac65e18a7c2b,Castreninkatu 1,00530,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+7ef1deebf2845bf0e789441361e93363,Tilkantori,00300,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,4,4,True
+b726faf0a41edd030d87644d5ecea5cf,Kulosaari metroasema,00570,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+f6a043878d0feed93b2a6ce5b85aa324,Kiskontie 4,00280,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+a380fcdf151edf5dec5b3b8837bb844c,Laajasalon liikuntapuisto palloiluhalli,00840,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,4,4,True
+63299126c5f21720ef39c51a8b0c2f17,Oulunkylä tori,00640,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+a30dc706125f85829ab8328597edd714,Eerikinkatu 6,00100,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+999a1448e44d4d7d61ebb83039ca7ed2,Kylpylänaukio,00140,Plugit Finland Oy,2026-12-14 05:17:14.750000+00:00,2,2,True
+8efe787d40a2f9e08c9f8f70f38dd0bf,Radisson Blu Royal,00100,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,3,3,True
+629c4375ce18f02628cce1f8e806820e,Urheiluhallit Pasila,00240,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,4,4,True
+48f01cb2c230bab7ec3b349175990124,Palkkatilanportti,00240,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,2,2,True
+25352096117a1ef081eda97a6712fc30,Malmin kirkko,00700,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,2,2,True
+f61f79bbc8a8dcc759c102c154565fc5,Hannanportti,00240,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,4,4,True
+900465fdfbbeb0f887c5c6c57a5f0241,Messipojankuja 3,00180,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,4,4,True
+78b5e4657881377cc63008fc33ece620,Lassilan liikuntapuisto,00440,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,2,2,True
+391856314a5f046c30d029e21096f9ef,Gyldenintie 15-17,00200,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,2,2,True
+a4821b916f1494fcdd05800fdfbb2c83,Rahakamarinportti,00240,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,2,2,True
+9edec8bdc65a915fb1c2bcd287c33fe7,Talin liikuntapuisto,00380,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,4,4,True
+1b1f3a06ba82f0519a60c01c354a6066,Radisson Blu Plaza,00100,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,3,3,True
+0e1202fd55bf3920a3ea1effc272d317,Maistraatinportti,00240,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,4,4,True
+5db2f57307ccb690762b6f520e11e4ac,Oulunkylä ala,00640,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,4,4,True
+f47895727f5d23a69c825b777f878623,Pitäjänmäen liikuntapuisto,00370,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,4,4,True
+4d9b813fa7ade51d598b744254176c67,P-Autotalo,00100,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,2,2,True
+865a5e18668789ff5b1bd67fca585da3,Malmin jäähalli,00700,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,4,4,True
+9a02ebbf246103d67352d65f2d65382a,Saukonpaadenranta 14,00180,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,2,2,True
+62188e510ce987618ae16efd90a0cdd6,Aurinkolahden uimaranta,00990,Plugit Finland Oy,2026-12-14 05:17:23.314000+00:00,4,4,True
+47bf0b3dbd340a5a52425b0e533d8758,Scandic Hakaniemi/Helsingin Siltasaarenkatu 14,00530,Plugit Finland Oy,2026-12-14 05:17:33.299000+00:00,4,4,True
+bdf58cf767631178e1a75551c73e99ec,Radisson Blu Seaside,00180,Plugit Finland Oy,2026-12-14 05:17:33.299000+00:00,3,3,True
+99b034b713d7a32a64a347519b9b27d3,OP Vallila Julkinen,00510,Plugit Finland Oy,2026-12-14 05:17:33.299000+00:00,4,4,True
+38a1f48cc70f2bb7bf68ca637b064f75,Koy Paciuksenkatu 21,00270 ,Plugit Finland Oy,2026-12-14 05:17:33.299000+00:00,10,10,True
+cd205c4003828ab1d99b66cb4572618e,Viikin normaalikoulu,00790,Plugit Finland Oy,2026-12-14 05:17:45.967000+00:00,2,2,True
+b33119482154199f1a626b4b37f4dc09,"Hiomotie 32, Vieraspaikat",00380,Plugit Finland Oy,2026-12-14 05:18:07.138000+00:00,2,2,True
+13fe0a56ae19bc4e7418d4ac395fb989,Eläinsairaala,00790,Plugit Finland Oy,2026-12-14 05:18:07.138000+00:00,4,4,True
+0f45932c30cb446d0114e1c4500d00fb,Unioninkatu 35,-,Plugit Finland Oy,2026-12-14 05:18:11.850000+00:00,2,2,True
+e38b9d8758f7ddb0ff5ce3d36c4cbd8a,Scandic Meilahti,00250,Plugit Finland Oy,2026-12-14 05:18:18.919000+00:00,5,5,True
+383e16d1abbfd37c4b09d2f7aceae7c3,K-Market Pikkupekka Oulunkylä,00640 ,K Auto Oy,2026-12-14 05:18:27.335000+00:00,4,4,True
+b4e82e2d4b82a3b0db2b650cc8dbab9c,Helsingin jäähalli pohjoinen,00250,Plugit Finland Oy,2026-12-14 05:18:27.537000+00:00,4,4,True
+a58324ee2e4138661ee08753b1828370,Biokeskus 1,00790,Plugit Finland Oy,2026-12-14 05:21:07.220000+00:00,2,2,True
+270039,Kontulan terveyskeskus,UNKNOWN,Virta Global Finland,2026-12-14 05:23:02.829000+00:00,8,8,True
+297276,Isonnevantie 22,00750,Virta Global Finland,2026-12-14 05:23:48.923000+00:00,1,1,True
+98b907d19a9cc8b3e06dfb6c5d0aec7e,Malminkartano liityntäpysäköinti,00410,Plugit Finland Oy,2026-12-14 05:23:58.070000+00:00,2,2,True
+6cf7c09a4f74fa7a15954a76c7992fde,Oskelantie 2,00320,Plugit Finland Oy,2026-12-14 05:24:13.026000+00:00,2,2,True
+4a55babe1e9863bca1a686ca4b804272,Eteläinen Hesperiankatu 22,00100,Plugit Finland Oy,2026-12-14 05:25:43.806000+00:00,4,4,True
+289012,Oulunkylän Terveysasema,00640,Virta Global Finland,2026-12-14 05:28:07.661000+00:00,2,2,True
+5b822c399db56a65dfe9bd64b955da12,Arcada Nova,00560,Plugit Finland Oy,2026-12-14 05:29:08.759000+00:00,2,2,True
+d3c76c0b88a080281b132efeea08b529,Puistola liityntäpysäköinti,00750,Plugit Finland Oy,2026-12-14 05:29:48.327000+00:00,2,2,True
+FI-ABC-639150475411584007,S-market Suutarila Helsinki,00750,ABC,2026-12-14 05:30:47.200000+00:00,8,8,True
+314073,As Oy Helsingin Trissa,00220,Virta Global Finland,2026-12-14 05:31:53.946000+00:00,6,6,True
+336570,Elvera Helsinki,00770,Nero,2026-12-14 05:31:53.946000+00:00,2,2,True
+285277,"AH Johanna, Haso Vinsentinkatu 5",00540,Virta Global Finland,2026-12-14 05:32:29.541000+00:00,14,14,True
+271056,Satamaparkki Premium,00220,Virta Global Finland,2026-12-14 05:32:29.541000+00:00,10,10,True
+270758,Katajanokan Terminaali,00160,Virta Global Finland,2026-12-14 05:32:29.541000+00:00,7,7,True
+289912,Terveydenhuollon keskusarkisto,00940,Virta Global Finland,2026-12-14 05:32:29.541000+00:00,2,2,True
+283465,Tietokuja 4 Vieraspaikat,00330,Virta Global Finland,2026-12-14 05:32:29.541000+00:00,2,2,True
+217378,Satamatalo Vuokralaiset (Julkinen),00140,Virta Global Finland,2026-12-14 05:33:20.376000+00:00,3,3,True
+217647,Länsiterminaali T2 (Julkinen),00220,Virta Global Finland,2026-12-14 05:33:20.376000+00:00,6,6,True
+229287,P-Atlas 3 krs,00220,Virta Global Finland,2026-12-14 05:33:20.376000+00:00,7,7,True
+229289,P-Atlas 6 krs,00220,Virta Global Finland,2026-12-14 05:33:20.376000+00:00,7,7,True
+204675,As Oy Helsingin Kuuluttajankatu 2,00300,VIRTA,2026-12-14 05:34:01.682000+00:00,5,5,True
+153353,Helsingin Satama Oy Olympiaparkki,00140,Virta Global Finland,2026-12-14 05:34:01.682000+00:00,9,9,True
+78980,As Oy Helsingin Hiihtäjäntien Kaarre,00810,Virta Global Finland,2026-12-14 05:34:27.564000+00:00,4,4,True
+78981,As Oy Helsingin Hiihtäjäntien Laakso,00810,Virta Global Finland,2026-12-14 05:34:27.564000+00:00,6,6,True
+79043,Jakomäentie 4-6,00770,Virta Global Finland,2026-12-14 05:34:27.564000+00:00,5,5,True
+81428,Metsävuokko - ID 40238,00600,Virta Global Finland,2026-12-14 05:34:27.564000+00:00,2,2,True
+118335,Telakkarannan Autohalli Julkinen AC,00150,Virta Global Finland,2026-12-14 05:34:27.564000+00:00,38,38,True
+114177,Saukonlaituri 3 krs,00220,Virta Global Finland,2026-12-14 05:34:27.564000+00:00,12,12,True
+32855,Arabia 135 - ID 20274,00560,Virta Global Finland,2026-12-14 05:34:51.884000+00:00,6,6,True
+37120,Saukonlaituri 4 krs,x,Virta Global Finland,2026-12-14 05:34:51.884000+00:00,12,12,True
+58847,Wetteri - Volvo,00750,Virta Global Finland,2026-12-14 05:34:51.884000+00:00,2,2,True
+70335,"Satamaparkki, perus 8",00220,Virta Global Finland,2026-12-14 05:34:51.884000+00:00,8,8,True
+1036,Arkadiankatu 23,00100,Virta Global Finland,2026-12-14 05:35:22.664000+00:00,8,8,True
+2118,KOy Tietokuja 2 Julkinen latauspiste 6461,00330,Virta Global Finland,2026-12-14 05:35:22.664000+00:00,2,2,True
+2122,KOy Estradi,00400,Virta Global Finland,2026-12-14 05:35:22.664000+00:00,4,4,True
+141898,Scandic Annankatu 2,00120,Virta Global Finland,2026-12-14 05:35:46.516000+00:00,5,5,True
+612,Hilton Helsinki Strand,00530,Virta Global Finland,2026-12-14 05:35:54.739000+00:00,3,3,True
+595,Scandic Park,00260,Virta Global Finland,2026-12-14 05:35:54.739000+00:00,3,3,True
+584,Hilton Kalastajatorppa,00330,Virta Global Finland,2026-12-14 05:35:54.739000+00:00,3,3,True
+329789,Roihupellon kampus pysäköinti,00880,Virta Global Finland,2026-12-14 05:36:27.151000+00:00,8,8,True
+2273d66e-478d-46d0-aba6-191e0e343f67,Meilahdentie 2,00250,eParking,2026-12-14 05:37:24.533000+00:00,1,1,True
+3b2ba90cd77cfa8798580c28ef659b61,Siltamäen liikuntapuisto,00740,Plugit Finland Oy,2026-12-14 05:37:52.252000+00:00,2,2,True
+76a9ab97bb984148cbf17eff910100ef,Vuosaaren Urheilutalo,00980,Plugit Finland Oy,2026-12-14 05:38:21.387000+00:00,6,6,True
+262788,V12 Sidosryhmät,00980,Virta Global Finland,2026-12-14 05:39:47.578000+00:00,2,2,True
+74500,As Oy Helsingin Kruunuvuorenkatu 2,00160,Virta Global Finland,2026-12-14 05:41:07.853000+00:00,5,5,True
+da7c4c2a4eab695444e81e120c9afe41,Kallahden kenttä,00980,Plugit Finland Oy,2026-12-14 05:42:04.797000+00:00,2,2,True
+176016,Fallkullan Kiilan Pysäköinti Oy Julkinen,00730,Virta Global Finland,2026-12-14 05:43:30.873000+00:00,2,2,True
+abba7248bfb6708b826de61c792bf506,Kumpulan Kampus,00560,Plugit Finland Oy,2026-12-14 05:43:39.347000+00:00,4,4,True
+7a867a65ab16362492548d02405a92a0,Lehtikuusenkenttä,00270,Plugit Finland Oy,2026-12-14 05:43:42.037000+00:00,4,4,True
+bb538e5c31ac7f218d1f94deecd75c8b,K-Market Suutarila,00750,K Auto Oy,2026-12-14 05:45:33.208000+00:00,4,4,True
+NO-AIM-639141683143372981,Taivallahden Kasarmi,00260,Aimo Charge,2026-12-14 05:45:52.608000+00:00,6,6,True
+ffe92d5e-5497-11ed-bc79-42010aa4003e,Lidl Helsinki - Vuosaari,00980,Lidl,2026-12-14 05:46:15.517000+00:00,3,3,True
+0fc57160-6a9b-11ed-963a-42010aa40fc0,Lidl Helsinki - Alppikylä,00770,Lidl,2026-12-14 05:46:15.517000+00:00,3,3,True
+d37893e8-a0d9-11ed-9091-42010aa40fc0,Lidl Helsinki - Pihlajamäki,00710,Lidl,2026-12-14 05:46:15.517000+00:00,3,3,True
+d4c299a6-89e5-11ee-a16b-42010aa40fc0,Lidl Helsinki - Konala,00390,Lidl,2026-12-14 05:46:15.517000+00:00,3,3,True
+NO-AIM-639141676648191428,Aku Korhosen Tie 8,00440,Aimo Charge,2026-12-14 05:46:16.325000+00:00,20,20,True
+934,Recharge Helsinki Outlet,00760,Recharge,2026-12-14 05:46:27.190000+00:00,14,14,True
+657,Recharge McDonald's Helsinki Pukinmäki,720,Recharge,2026-12-14 05:46:27.190000+00:00,6,6,True
+765,Recharge Messukeskus Helsinki,520,Recharge,2026-12-14 05:46:27.190000+00:00,48,48,True
+37864fac570c613840e80a4d0cbc5fbe,Ruskeasuon liikuntapuisto,00280,Plugit Finland Oy,2026-12-14 05:47:46.304000+00:00,2,2,True
+d7f12916f161facac9ec66f9cf8ad314,Engelinaukio,00150,Plugit Finland Oy,2026-12-14 05:48:35.536000+00:00,4,4,True
+39986,Chydenia-talo,00100,Virta Global Finland,2026-12-14 05:48:52+00:00,4,4,True
+906486d17383df28642c6e58cd5a8b05,K-Supermarket Torpparinmäki,00690,K Auto Oy,2026-12-14 05:49:05.804000+00:00,4,4,True
+3cf6955ebb2dde06a6ad8dc8288cc045,Aurorankatu 1,00100,Plugit Finland Oy,2026-12-14 05:49:41.907000+00:00,4,4,True
+FI-ABC-639150481337271755,S-market Bulevardi Helsinki,00120,ABC,2026-12-14 05:50:00.998000+00:00,8,8,True
+f3921226-9724-46a7-8cfd-0d3e17f55b41,Kasarmikatu 11-13,00130,eParking,2026-12-14 05:50:36.617000+00:00,2,2,True
+901a649eb42f08f8ac30a113ec0eb41c,Meilahden liikuntakeskus,00250,Plugit Finland Oy,2026-12-14 05:50:45.873000+00:00,2,2,True
+320005,Keskuskatu 7,00100,Virta Global Finland,2026-12-14 05:51:32.746000+00:00,8,8,True
+270501,As Oy Ulvilantie 29 Yhteiskäyttöpaikat,00350,Virta Global Finland,2026-12-14 05:52:06.187000+00:00,2,2,True
+88cad126d02ce47e74e9f53515596f1c,Lauttasaarentie 11,00200,Plugit Finland Oy,2026-12-14 05:52:15.113000+00:00,4,4,True
+4296964e-562f-11ed-a134-42010aa40078,Lidl Helsinki - Ala-Tikkurila,00750,Lidl,2026-12-14 05:52:58.558000+00:00,3,3,True
+c98ae8a452fa981a50fdf99897fa3b90,Johanneksentie 1,00120,Plugit Finland Oy,2026-12-14 05:53:08.459000+00:00,4,4,True
+547be1af4dedbfe70babbabda9da14ff,"Sturenkatu 21, Helsinki",00510,Plugit Finland Oy,2026-12-14 05:53:51.618000+00:00,4,4,True
+144535,Holiday Inn Helsinki expo,00520,Virta Global Finland,2026-12-14 05:55:00.755000+00:00,6,6,True
+315936,Melkinlaituri 3krs,00220,Virta Global Finland,2026-12-14 05:55:00.941000+00:00,16,16,True
+3c6b49a560ddf83c834c866ee22cf878,Stenbäckinkatu 26,00250,Plugit Finland Oy,2026-12-14 05:55:29.451000+00:00,2,2,True
+9046,KOY Konalaterra Public,00390,Virta Global Finland,2026-12-14 05:56:30.169000+00:00,4,4,True
+ac6ae3eea0f4f83400737b9ca9fcf130,K-Supermarket Hertta,00810,K Auto Oy,2026-12-14 05:56:57.104000+00:00,6,6,True
+88de109ef45e1b75206956c9f1a09de7,Haagan tori,00320,Plugit Finland Oy,2026-12-14 05:57:42.887000+00:00,4,4,True
+335428,Pakilan peruskoulu,00660,Virta Global Finland,2026-12-14 05:58:34.704000+00:00,2,2,True
+5330df3307317c2d5199f348b2168346,Telkkäkuja 3,00200,Plugit Finland Oy,2026-12-14 05:59:48.936000+00:00,2,2,True
+9595f55984522d13f78eae30858eddab,Josafatinkatu,00510,Plugit Finland Oy,2026-12-14 06:00:07.390000+00:00,4,4,True
+4db8768dbea7ffe3b81849a4f0ef6a61,"Latokartanonkaari 5, C-rakennus",00790,Plugit Finland Oy,2026-12-14 06:00:16.880000+00:00,10,10,True
+323564,Kiinteistö Oy Lönnrotinkatu 20,00120,Virta Global Finland,2026-12-14 06:00:39.212000+00:00,5,5,True
+229288,P-Atlas 4 krs,00220,Virta Global Finland,2026-12-14 06:00:42.745000+00:00,7,7,True
+972,Kiinteistö Oy Tilkan Parkki (Aimo Park Tilkka),00300,Evenli Oy,2026-12-14 06:01:46.695000+00:00,12,12,True
+1002,Helsingin Autotalo Oy,00100,Evenli Oy,2026-12-14 06:01:46.695000+00:00,10,10,True
+6,Liikunta- ja hyvinvointikeskus Puro Oy,00900,Evenli Oy,2026-12-14 06:01:46.695000+00:00,2,2,True
+95,Koy Helsingin Salmisaarentalo / Porkkalankatu 13,00180,Evenli Oy,2026-12-14 06:01:46.695000+00:00,5,5,True
+713,Kiinteistö Oy Kaapelitalo / Suvilahti,00540,Evenli Oy,2026-12-14 06:01:46.695000+00:00,10,10,True
+787,EuroPark P-Ruoholahti,00180,Evenli Oy,2026-12-14 06:01:46.695000+00:00,12,12,True
+712,Kiinteistö Oy Kaapelitalo / Kaapelitehdas,00180,Evenli Oy,2026-12-14 06:01:46.695000+00:00,14,14,True
+951,Kiinteistö Oy Hankasuontie 11 A,00390,Evenli Oy,2026-12-14 06:01:46.695000+00:00,8,8,True
+37057,P-Atlas 5 krs,00220,Virta Global Finland,2026-12-14 06:01:53.802000+00:00,7,7,True
+d60b730ecc24ac9904d3f86527ccef57,Säästöpankinranta,00530,Plugit Finland Oy,2026-12-14 06:02:22.208000+00:00,2,2,True
+268039,Lämmittäjänkatu 2,00880,Virta Global Finland,2026-12-14 06:02:25.058000+00:00,4,4,True
+8440e383754ffd1780f00d669fbe3460,Tammasaarenlaituri 5,00180,Plugit Finland Oy,2026-12-14 06:03:07.560000+00:00,4,4,True
+FI-ABC-639150455196510937,S-market Herttoniemi Helsinki,00810,ABC,2026-12-14 06:03:08.296000+00:00,8,8,True
+6d930fe71130488f8c68d8ca2b028791,Pirkkolan liikuntapuisto pohjoinen,00630,Plugit Finland Oy,2026-12-14 06:03:32.199000+00:00,8,8,True
+a1282b43f583b67eb948cd299ed8a8a0,Hesburger Pukinmäki,00720,Plugit Finland Oy,2026-12-14 06:05:09.159000+00:00,6,6,True
+f2ff5687a4c4e820bf7a0b251324383b,Siltasaarenkatu 15,00530,Plugit Finland Oy,2026-12-14 06:05:17.245000+00:00,2,2,True
+67928,Helen Salmisaari,00180,Virta Global Finland,2026-12-14 06:06:16.855000+00:00,2,2,True
+1aa1e2c1fdd3929f37f013a0b0b5c736,Messeniuksenkatu 3,00250,Plugit Finland Oy,2026-12-14 06:06:23.468000+00:00,2,2,True
+2be2929c999a351bb3674480b41ac059,K-Citymarket Helsinki Easton (P3),00930,K Auto Oy,2026-12-14 06:06:54.768000+00:00,12,12,True
+2972143a6b3befff1c30653de11d270d,Vattuniemen puistotie 3,00210,Plugit Finland Oy,2026-12-14 06:07:20.948000+00:00,4,4,True
+dcedd9a561ca902b54809fcac94e3209,Pikku Satamakatu,00160,Plugit Finland Oy,2026-12-14 06:07:44.172000+00:00,2,2,True
+ec5b7ea7-0ec3-4523-8f62-a170d29b0823,P Resiina nopea,00101,eParking,2026-12-14 06:07:44.198000+00:00,4,4,True
+58e04014edebfdfc99945479e06ac4d6,Kaarelan jäähalli,00430,Plugit Finland Oy,2026-12-14 06:07:59.493000+00:00,4,4,True
+329,Vallilan Akseli & Elina,00510,Wolttinen,2026-12-14 06:08:07.975000+00:00,2,2,True
+c2ca2286f7e2404283c4f13f75e30ec5,Maunulan liikuntahalli,00630,Plugit Finland Oy,2026-12-14 06:08:35.152000+00:00,4,4,True
+277512,KOy Ruosilankulma,00390,Virta Global Finland,2026-12-14 06:09:20.601000+00:00,2,2,True
+FI-ABC-639150464544870642,Alepa Fallkulla Helsinki,00730,ABC,2026-12-14 06:10:13.848000+00:00,4,4,True
+148032,Nurminen Logistics Services Oy,00980,Virta Global Finland,2026-12-14 06:10:43.009000+00:00,6,6,True
+80628bb3-0e61-499a-b15a-7ff814c6c9f4,P-Rahakamari nopea,00240,eParking,2026-12-14 06:10:49.896000+00:00,2,2,True
+335b36b21a414ee0cffa51f2d7eb3038,Sompasaarenlaituri,00540,Plugit Finland Oy,2026-12-14 06:11:26.468000+00:00,4,4,True
+69315c6bd2067f4a97602ad8c79d5a4d,Siilitien metroasema,00800,Plugit Finland Oy,2026-12-14 06:11:32.619000+00:00,2,2,True
+114175,Saukonlaituri 2 krs,00220,Virta Global Finland,2026-12-14 06:11:44.848000+00:00,12,12,True
+157182,Itälahdenkatu 14,00210,Virta Global Finland,2026-12-14 06:12:53.553000+00:00,12,12,True
+229286,P-Atlas 2 krs,00220,Virta Global Finland,2026-12-14 06:13:11.051000+00:00,7,7,True
+a6835dc1acb76b940f6d14c90399ec53,Metsätalo,00170,Plugit Finland Oy,2026-12-14 06:13:14.296000+00:00,2,2,True
+3a87228c98dafe6000ee3b1abb520123,P-CityForum,00100,Plugit Finland Oy,2026-12-14 06:13:24.840000+00:00,16,16,True
+6ea6fb6166a3245c717c1364a16eb4a3,Paloheinän ulkoilualue,00670,Plugit Finland Oy,2026-12-14 06:13:37.827000+00:00,4,4,True
+b243ff332523fbe843e69038c53b3244,Alvar Aallon katu,00100,Plugit Finland Oy,2026-12-14 06:13:41.708000+00:00,4,4,True
+157209,KOy Helsingin Valimotie 17-19 Julkinen,00380,Virta Global Finland,2026-12-14 06:13:54.139000+00:00,2,2,True
+74f387b5d06c31f396601382ee321113,Taxi Ruoholahti (M),00180,Plugit Finland Oy,2026-12-14 06:14:27.264000+00:00,2,2,True
+60809900b03e7df061fce00d0f3fcf77,Porintie 2,00350,Plugit Finland Oy,2026-12-14 06:14:35.555000+00:00,4,4,True
+5b8f9b669c084aafe0264714595b931f,Urheiluhallit Mäkelänrinne,00550,Plugit Finland Oy,2026-12-14 06:15:19.104000+00:00,8,8,True
+a4b58ec411159e0b9014a3a3cb78baa3,Linnankoskenkatu 8,00250,Plugit Finland Oy,2026-12-14 06:15:39.523000+00:00,4,4,True
+8356,Neste-lataus Helsinki Hermanni,00580,Neste MY Uusiutuva Lataus,2026-12-14 06:15:52.970000+00:00,4,4,True
+106454,As Oy Helsingin Birger,UNKNOWN,Virta Global Finland,2026-12-14 06:15:53.991000+00:00,15,15,True
+1769,"Salmiparkki, Ruoholahti 3",00180,Virta Global Finland,2026-12-14 06:15:55.652000+00:00,12,12,True
+39008,KOy Estradi,00441,Virta Global Finland,2026-12-14 06:15:56.019000+00:00,4,4,True
+315935,Melkinlaituri 2krs,00220,Virta Global Finland,2026-12-14 06:16:14.293000+00:00,16,16,True
+266154,Rokkiparkki P1 vasen puoli,00220,Virta Global Finland,2026-12-14 06:16:23.052000+00:00,14,14,True
+a1d7894563eb2549ced3e781e52591c1,Munkkiniemen puistotie 21,00330,Plugit Finland Oy,2026-12-14 06:16:48.791000+00:00,4,4,True
+1447,Ruohoparkki,00180,Virta Global Finland,2026-12-14 06:16:59.059000+00:00,12,12,True
+b0b9ae811e0f9052042ae2f1d730e9be,Arkadiankatu 36,00100,Plugit Finland Oy,2026-12-14 06:17:09.925000+00:00,2,2,True
+NO-AIM-639141679951900139,Kuortaneenkatu 1,00520,Aimo Charge,2026-12-14 06:17:23.327000+00:00,11,11,True
+26d37d062444b58627304ef16b0553ec,Vellamonkatu,00550,Plugit Finland Oy,2026-12-14 06:17:33.870000+00:00,4,4,True
+05c80a4ffa2d0a66fff882fcae873944,Sinebrychoffinkatu,00120,Plugit Finland Oy,2026-12-14 06:17:53.451000+00:00,4,4,True
+80872,EuroPark P-Autotalo,00100,Virta Global Finland,2026-12-14 06:18:49.246000+00:00,8,8,True
+41b767726e6a83a4c0abecfda79b2ddb,Koy Porkkalankatu 5,00180,Plugit Finland Oy,2026-12-14 06:18:53.446000+00:00,13,13,True
+337232,Elvera Helsinki,00770,Nero,2026-12-14 06:19:13.746000+00:00,3,3,True
+eab69c8bf16ff7b15d54917cbe6207b8,Kanavaranta,00160,Plugit Finland Oy,2026-12-14 06:19:16.700000+00:00,4,4,True
+4dca79909333ae12e1c978aa86df6394,K-Rauta Lanterna,00880,K Auto Oy,2026-12-14 06:19:21.886000+00:00,8,8,True
+30684efd8f1a69ccdb998a6885d6cede,Siltavuoren Penger,00170,Plugit Finland Oy,2026-12-14 06:19:40.971000+00:00,4,4,True
+4c42b18e4aa59e57badcaf759a543464,Leonkatu,00540,Plugit Finland Oy,2026-12-14 06:19:53.517000+00:00,2,2,True
+306476,NSF V Office eteläesplanadi 2,00130,Virta Global Finland,2026-12-14 06:20:25.131000+00:00,3,3,True
+703f47f449facdca9bf97b7a9bd3a9ab,Ehrenströmintie 14,00140,Plugit Finland Oy,2026-12-14 06:20:28.726000+00:00,2,2,True
+70baf9b82e9f329e1ac042dd09a5e76d,Suvilahti,00540,Plugit Finland Oy,2026-12-14 06:21:03.206000+00:00,4,4,True
+71170574e6990e1a74682395f1a10562,Merikasarminkatu,00160,Plugit Finland Oy,2026-12-14 06:21:33.318000+00:00,2,2,True
+FI-ABC-639150468943725617,S-market Pukinmäki Helsinki,00720,ABC,2026-12-14 06:22:03.195000+00:00,8,8,True
+46366,HUS Lastensairaala,UNKNOWN,Virta Global Finland,2026-12-14 06:22:25.210000+00:00,6,6,True
+644b5d7d045ce53f7d90c3ab71bcfa4e,Esterinportti,00240,Plugit Finland Oy,2026-12-14 06:22:33.310000+00:00,4,4,True
+0f1dcb667f9f9db784b782db9c67b438,Kapteeninpuistikko,00140,Plugit Finland Oy,2026-12-14 06:22:41.740000+00:00,6,6,True
+8345,Neste-lataus Helsinki Eläintarha,00240,Neste My Uusiutuva Lataus,2026-12-14 06:22:56.089000+00:00,5,5,True
+1d37b683680f10bfe6c0e10717ab43ae,Kauppakeskus REDI,00580,Plugit Finland Oy,2026-12-14 06:24:07.048000+00:00,6,6,True
+6bccdef915596feebe118f432ef81a91,Hietalahden tori,00180,Plugit Finland Oy,2026-12-14 06:24:11.709000+00:00,8,8,True
+a648a9b9e542b22392209c455abb9851,Hesburger Helsinki Konala,00390,Plugit Finland Oy,2026-12-14 06:24:17.992000+00:00,4,4,True
+0a7a75ae88ad3cc51897a70f9e4e0b24,Kaikukatu,00530,Plugit Finland Oy,2026-12-14 06:24:24.651000+00:00,2,2,True
+b768e023336c8358e738ce85c2189b2f,K-Supermarket Jakomäki,00770,K Auto Oy,2026-12-14 06:25:25.707000+00:00,5,5,True
+7522257c9d5fb212c7ac333fcc53de49,Hernesaarenkatu 5,00150,Plugit Finland Oy,2026-12-14 06:25:28.464000+00:00,4,4,True
+286066,Santahamina-talo,00860,Virta Global Finland,2026-12-14 06:26:09.847000+00:00,7,7,True
+147140,Konalaterra Parkkihalli,00390,Virta Global Finland,2026-12-14 06:26:43.515000+00:00,10,10,True
+2bd1dee3c817fb94c4476d69dc665149,Suomen Ympäristökeskus SYKE,00790,Plugit Finland Oy,2026-12-14 06:26:45.461000+00:00,2,2,True
+54851,Eve Mini Virta Stock,00100,Virta Global Finland,2026-12-14 06:26:46.239000+00:00,14,14,True
+13c31d60fdf905ef57d148ff7f54cd09,Ullankatu 3,00140,Plugit Finland Oy,2026-12-14 06:26:48.624000+00:00,2,2,True
+23cf14be22663119dff7d81cc222a3f5,Maneesikatu 2,00170,Plugit Finland Oy,2026-12-14 06:27:10.584000+00:00,6,6,True
+NO-AIM-639141795217800761,Stockmann Helsinki,00100,Aimo Charge,2026-12-14 06:27:17.253000+00:00,16,16,True
+74adda39f6036abed7c1cb7542e4739a,Niemenmäenkuja 1,00350,Plugit Finland Oy,2026-12-14 06:27:21.892000+00:00,2,2,True
+1a665c8bf8aab8dc8464dea500940385,Kotkankatu 4,00510,Plugit Finland Oy,2026-12-14 06:27:22.723000+00:00,4,4,True
+280834,Koy Soidinkuja 4-6,00700,Virta Global Finland,2026-12-14 06:27:31.528000+00:00,10,10,True
+343682,Pasilan Linkki,00240,Virta Global Finland,2026-12-14 06:27:44.807000+00:00,4,4,True
+266152,Rokkiparkki P2 vasen takaosa,00220,Virta Global Finland,2026-12-14 06:27:47.096000+00:00,16,16,True
+299666,Jakomäen sydän,00770,Virta Global Finland,2026-12-14 06:27:48.349000+00:00,4,4,True
+e85b34088910940aabcae257ca22dbd9,Jätkäsaaren liikuntapuisto,00220,Plugit Finland Oy,2026-12-14 06:27:48.472000+00:00,6,6,True
+abb467a0a5f4b7185a3e0794d7549c29,Herttoniemenrannan liikuntapuisto,00810,Plugit Finland Oy,2026-12-14 06:28:09.679000+00:00,6,6,True
+223624,Hansaterminaali Julkiset,00980,Virta Global Finland,2026-12-14 06:28:20.703000+00:00,4,4,True
+NO-AIM-639141683725393175,Aimo Park Vallila,00520,Aimo Charge,2026-12-14 06:28:34.446000+00:00,18,18,True
+ded101e4ed269d7c9100ecd489417319,Messukeskus,00520,K Auto Oy,2026-12-14 06:29:08.605000+00:00,7,7,True
+c226dddcd0efc2d14b3fbeb45280c019,Pajalahden venesatama,00200,Plugit Finland Oy,2026-12-14 06:30:38.766000+00:00,4,4,True
+22,St1 Lataus Helsinki Kruununhaka,00170,St1,2026-12-14 06:30:39.759000+00:00,4,4,True
+c77c4a6a37c7a4476d68fe055b03ad90,Sähkötalo Kamppi,00100,Plugit Finland Oy,2026-12-14 06:30:41.971000+00:00,5,5,True
+b5eeea613ae6a15a32fdb1b23ad7a1a6,"Teollisuuskatu 21, Helsinki",00510,Plugit Finland Oy,2026-12-14 06:30:46.652000+00:00,5,5,True
+8cbff2642dabb4bc7429d00f799ccbba,Vespertie 12-8,00320,Plugit Finland Oy,2026-12-14 06:30:49.059000+00:00,2,2,True
+9e78fe08b6c62536b47782ede042ef3e,P-Eliel,00100,Plugit Finland Oy,2026-12-14 06:31:01.198000+00:00,11,11,True
+217365,Katajanokan Terminaali (julkinen),00160,Virta Global Finland,2026-12-14 06:31:25.200000+00:00,8,8,True
+208375,Maistraatinportti 1,00240,Virta Global Finland,2026-12-14 06:31:34.234000+00:00,50,50,True
+59a56a88fa7f39dc85aa7d0cde8e8cda,Kivikko Areena,00940,Plugit Finland Oy,2026-12-14 06:31:37.959000+00:00,4,4,True
+ba13748dbb7ae0b5ed0b0f90af509f9b,Merikatu,00150,Plugit Finland Oy,2026-12-14 06:31:40.412000+00:00,6,6,True
+FI-ABC-639150468604208208,Prisma Herttoniemi Helsinki,00880,ABC,2026-12-14 06:31:53.943000+00:00,6,6,True
+FI-ABC-639150481084822105,S-market Vallila Helsinki -1.krs,00510,ABC,2026-12-14 06:32:03.372000+00:00,4,4,True
+a0acc974b1ddc5380fa159c4c0b3c9f8,"Novoparkki, Karvaamokuja 2D",00380,Plugit Finland Oy,2026-12-14 06:32:07.712000+00:00,51,51,True
+18f70e49f7a311984b72ee1f25abb626,Eteläinen Rautatiekatu 6,00100,Plugit Finland Oy,2026-12-14 06:32:17.221000+00:00,2,2,True
+bec2a70521572ff22b564bf4a5108126,K-Rauta Helsinki Oulunkylä,00640,K Auto Oy,2026-12-14 06:32:21.558000+00:00,8,8,True
+32,St1 Lataus Helsinki Ala-Tikkurila,00750,St1,2026-12-14 06:32:31.487000+00:00,12,12,True
+972ee1cc-5b20-11f0-a90b-42010aa400b8,Lidl Helsinki - Jätkäsaari,00220,Lidl,2026-12-14 06:32:39.775000+00:00,3,3,True
+401b1a1d97e70e852f2b2bf62fddcd3a,K-Auto Helsinki,00800,K Auto Oy,2026-12-14 06:32:43.786000+00:00,22,22,True
+266151,Rokkiparkki P2 vasen etuosa,00220,Virta Global Finland,2026-12-14 06:32:51.968000+00:00,22,22,True
+NO-AIM-639141679629129576,Kauppakeskus Kluuvi,00100,Aimo Charge,2026-12-14 06:33:02.539000+00:00,10,10,True
+efcfc160383dd4eff236815a3eb0b6ac,Kauppakeskus Saari,00840,Plugit Finland Oy,2026-12-14 06:33:06.325000+00:00,6,6,True
+36978,Kauppakeskus Arabia,00550,Virta Global Finland,2026-12-14 06:33:07.018000+00:00,4,4,True
+NO-AIM-639316395240645647,Kauppakeskus Itis,00930,Aimo Charge,2026-12-14 06:33:14.336000+00:00,50,50,True
+e8da355ec95fc10c346451250a11d681,K-Supermarket Arabia,00560,K Auto Oy,2026-12-14 06:33:21.495000+00:00,10,10,True
+fb21d05547afdaa98abdc3d6a7180c53,Veho Herttoniemi Julkiset,00880,Plugit Finland Oy,2026-12-14 06:33:25.162000+00:00,12,12,True
+47b5a1e2d397a492d0b9e523db74f141,Scandic Pasila,00240,Plugit Finland Oy,2026-12-14 06:33:26.763000+00:00,6,6,True
+718,Recharge McDonald's Kivikko,940,Recharge,2026-12-14 06:33:43.631000+00:00,6,6,True
+323109,Postipuiston Pysäköinti Oy,00240,Virta Global Finland,2026-12-14 06:33:54.393000+00:00,16,16,True
+FI-ABC-639150455328972830,S-market Jakomäki Helsinki,00770,ABC,2026-12-14 06:34:06.009000+00:00,8,8,True
+332362,Rousilankuja 3 julkiset latauslaitteet,00390,Virta Global Finland,2026-12-14 06:34:28.247000+00:00,3,3,True
+54e67d1fe252b200dad1ac65df9196c3,K Citymarket Helsinki Columbus,00980,K Auto Oy,2026-12-14 06:34:29.928000+00:00,6,6,True
+d858d0d5-502f-4ea3-8b57-98fe08793697,P-Palkkatila nopea,00240,eParking,2026-12-14 06:34:39.363000+00:00,4,4,True
+NO-AIM-639141676265060214,Aitio Business Park,00250,Aimo Charge,2026-12-14 06:35:02.832000+00:00,6,6,True
+FI-ABC-639150451936075957,S-market Redi K3 Helsinki,00580,ABC,2026-12-14 06:35:13.760000+00:00,12,12,True
+21,St1 Lataus Helsinki Tullinpuomi,00270,St1,2026-12-14 06:35:31.624000+00:00,12,12,True
+1756,Pasilan Visio (5600),00240,Virta Global Finland,2026-12-14 06:35:41.808000+00:00,10,10,True
+188104,Kettukuja 4,00800,Virta Global Finland,2026-12-14 06:35:44.519000+00:00,8,8,True
+84a52432f07cba52161b0fa156a09b89,"Op Vallila , Parkkitaso P1",00510,Plugit Finland Oy,2026-12-14 06:36:04.829000+00:00,92,92,True
+9bd99150-68db-49da-bae9-ad345b2c82b2,"Vieraspaikat, Takomotie 8",00380,eParking,2026-12-14 06:36:06.405000+00:00,20,20,True
+deb3380398256a2e6ab5dd4adb231982,Oulunkylä ylä,00640,Plugit Finland Oy,2026-12-14 06:36:10.885000+00:00,4,4,True
+114125,Saukonlaituri 1 krs,00220,Virta Global Finland,2026-12-14 06:36:13.658000+00:00,15,15,True
+266153,Rokkiparkki P2 oikea takaosa,00220,Virta Global Finland,2026-12-14 06:36:46.344000+00:00,18,18,True
+FI-ABC-639150455280967378,Prisma Itäkeskus Helsinki,00900,ABC,2026-12-14 06:36:52.796000+00:00,16,16,True
+73571,As Oy Korkeavuorenkatu 2 a,00140,Virta Global Finland,2026-12-14 06:36:52.901000+00:00,4,4,True
+313366,KOy Helsingin Työpajankatu 13 ulkopaikat,00580,Virta Global Finland,2026-12-14 06:37:12.391000+00:00,6,6,True
+3ced4014-6a9b-11ed-8611-42010aa40fc0,Lidl Helsinki - Pakila,00660,Lidl,2026-12-14 06:37:18.256000+00:00,3,3,True
+292719,Stadin ammattiopisto vilppulatien toimipaikka,00700,Virta Global Finland,2026-12-14 06:37:39.708000+00:00,2,2,True
+NO-AIM-639141684081172614,Veikkaus Arena,00240,Aimo Charge,2026-12-14 06:37:46.118000+00:00,12,12,True
+3340,Scandic Marski,00100,Virta Global Finland,2026-12-14 06:37:52.661000+00:00,4,4,True
+120371,Rokkiparkki P1 oikea puoli,00220,Virta Global Finland,2026-12-14 06:37:55.419000+00:00,14,14,True
+af284285160dc44a3ef3b2aa09cb4aab,Töölöntulli,00250,Plugit Finland Oy,2026-12-14 06:38:01.989000+00:00,6,6,True
+268779,Myllypuron kampus,00920,Virta Global Finland,2026-12-14 06:38:03.600000+00:00,4,4,True
+55c9b592b14142d75ae0d3ecc909cac5,Pirkkolan liikuntapuisto eteläinen,00630,Plugit Finland Oy,2026-12-14 06:38:09.775000+00:00,4,4,True
+FI-ABC-639150475324868467,Mannerheimintie Helsinki,00250,ABC,2026-12-14 06:38:19.514000+00:00,6,6,True
+NO-AIM-639141679332619377,Aimo Park Kasarmitori,00130,Aimo Charge,2026-12-14 06:38:19.589000+00:00,10,10,True
+NO-AIM-639141681435046589,Siltasaari 10,00530,Aimo Charge,2026-12-14 06:38:26.953000+00:00,8,8,True
+122622,Lönnrotinkatu 12,00120,Virta Global Finland,2026-12-14 06:38:43.979000+00:00,12,12,True
+10621,19617 Columbus parkkihalli,00000,Virta Global Finland,2026-12-14 06:38:52.010000+00:00,6,6,True
+NO-AIM-639128710476776953,Iso Erottaja,00120,Aimo Charge,2026-12-14 06:38:56.414000+00:00,25,25,True
+181569,Danske Bank,00240,Virta Global Finland,2026-12-14 06:38:59.200000+00:00,10,10,True
+1858a2b1-be67-4a52-9e8c-a913ece90ceb,Sahaajankatu 28,00880,eParking,2026-12-14 06:39:05.855000+00:00,2,2,True
+189436,KOY Kutomotie 16,00380,Virta Global Finland,2026-12-14 06:39:13.887000+00:00,4,4,True
+e4a8ed7f595e0520feb6dbbd985b31ca,Biomedicum,00290,Plugit Finland Oy,2026-12-14 06:39:21.573000+00:00,4,4,True
+c3123a11a266f891cea72065bff4bb82,Kauppakeskus Kaari,00420,Plugit Finland Oy,2026-12-14 06:39:26.320000+00:00,25,25,True
+ca310cfc0811d46b079fcc924d30f802,Rajasaarenpenger,00250,Plugit Finland Oy,2026-12-14 06:39:27.848000+00:00,2,2,True
+b27da81b1793ddbfccbf78898a31d4bc,Töölön kisahalli,00250,Plugit Finland Oy,2026-12-14 06:39:35.854000+00:00,4,4,True
+23,St1 Lataus Helsinki Itäkeskus,00930,St1,2026-12-14 06:39:36.059000+00:00,12,12,True
+25,St1 Lataus Helsinki Lauttasaari,00210,St1,2026-12-14 06:39:36.266000+00:00,4,4,True
+286725,Malminkartanon terveyskeskus,00410,Virta Global Finland,2026-12-14 06:39:41.852000+00:00,2,2,True
+07a2eb17aa24b25ff0204b73e304d8be,Hakamäenkuja,00280,Plugit Finland Oy,2026-12-14 06:39:42.880000+00:00,4,4,True
+249117,M117,00280,Virta Global Finland,2026-12-14 06:39:58.240000+00:00,14,14,True
+NO-AIM-639141678158449773,Aimo Park Finlandia,00100,Aimo Charge,2026-12-14 06:40:03.367000+00:00,24,24,True
+b71dd66a-22d3-47b8-a929-e5afe3e2b591,P-Veturi nopea,00520,eParking,2026-12-14 06:40:16.579000+00:00,10,10,True
+FI-ABC-639150478953996231,Prisma Viikki Helsinki,00790,ABC,2026-12-14 06:40:19.365000+00:00,12,12,True
+01f4795a-6a9b-11ed-aa8b-42010aa40fc0,Lidl Helsinki - Tukkutori,00580,Lidl,2026-12-14 06:40:19.602000+00:00,3,3,True
+5c7fe14ee4d2b955a69755bba21a22b4,K-Supermarket Lauttasaari,00210,K Auto Oy,2026-12-14 06:40:26.321000+00:00,8,8,True
+81213,Home Hotel Jugend Lönnrotinkatu 27,00180,Virta Global Finland,2026-12-14 06:40:28.155000+00:00,4,4,True
+170469,HTC Helsinki Oy,00180,Virta Global Finland,2026-12-14 06:40:39.734000+00:00,47,47,True
+57121,ICU EVE Virta Stock,00240,Virta Global Finland,2026-12-14 06:40:44.450000+00:00,50,50,True
+NO-AIM-639141677064313208,Atomitie 5,00370,Aimo Charge,2026-12-14 06:41:09.394000+00:00,4,4,True
+FI-ABC-639150455231170729,Prisma Kaari Helsinki,00420,ABC,2026-12-14 06:41:17.257000+00:00,12,12,True
+309851,Technopolis K2-H3 HPC,00180,Virta Global Finland,2026-12-14 06:41:22.055000+00:00,5,5,True
+5723a14e8fe234dc2bf1c28b163305ad,Plugit K-Market Töyrynummi,00740,Plugit Finland Oy,2026-12-14 06:41:31.354000+00:00,4,4,True
+FI-ABC-639150464746519055,S-market Pitäjänmäki Helsinki,00380,ABC,2026-12-14 06:41:36.387000+00:00,8,8,True
+181523,Ratapihantie 7 Julkinen,00520,Virta Global Finland,2026-12-14 06:41:40.241000+00:00,6,6,True
+FI-ABC-639150475518738369,S-market Columbus Helsinki,00980,ABC,2026-12-14 06:41:41.969000+00:00,8,8,True
+cf4abe86-4672-4e8d-80ea-4f20831825fb,"Latauspaikat 3,7 kW",00580,eParking,2026-12-14 06:41:47.245000+00:00,165,165,True
+NO-AIM-639141681117234814,Lähipalvelukeskus Hertsi,00810,Aimo Charge,2026-12-14 06:41:52.388000+00:00,20,20,True
+11756,Rokkiparkki P2 oikea etuosa,00220,Virta Global Finland,2026-12-14 06:41:53.417000+00:00,16,16,True
+FI-ABC-639150481291012581,S-market Pakila Helsinki,00660,ABC,2026-12-14 06:42:03.462000+00:00,8,8,True
+296376,ABB Pitäjänmäki,00380,Virta Global Finland,2026-12-14 06:42:09.671000+00:00,2,2,True
+a28fb4e8c49da017b3316527ff87c127,K-Citymarket Malmi,00700,K Auto Oy,2026-12-14 06:42:10.535000+00:00,13,13,True
+73472,KOy Kutomotie 18,00380,Virta Global Finland,2026-12-14 06:42:11.031000+00:00,2,2,True
+234860,Lammenrannan pysäköinti,00430,Virta Global Finland,2026-12-14 06:42:20.226000+00:00,37,37,True
+3358,KOy Helsingin Lepakko,00180,Virta Global Finland,2026-12-14 06:42:20.948000+00:00,42,42,True
+da9cb489965f54b16069a3bbb0026025,Kauppakeskus Redi K2,00580,Plugit Finland Oy,2026-12-14 06:42:28.353000+00:00,12,12,True
+FI-ABC-639165940918179177,Prisma Tripla P3 Helsinki,00520,ABC,2026-12-14 06:42:39.765000+00:00,12,12,True
+505fbb06931b43c49708c9700be62593,Kumpula / Physicum,00560,Plugit Finland Oy,2026-12-14 06:42:42.293000+00:00,2,2,True
+329897,Kotihoito,00640,Virta Global Finland,2026-12-14 06:42:43.154000+00:00,5,5,True
+0cb9bad7b430c2dccfbeaf7a3d405a6e,F-talo,00790,Plugit Finland Oy,2026-12-14 06:42:46.080000+00:00,2,2,True
+10986,Danske Bank,00240,Virta Global Finland,2026-12-14 06:42:46.653000+00:00,30,30,True
+315934,Melkinlaituri 1krs,00220,Virta Global Finland,2026-12-14 06:42:51.202000+00:00,12,12,True
+FI-ABC-639150464706320132,S-market Malmi Helsinki,00780,ABC,2026-12-14 06:42:52.666000+00:00,8,8,True
+8317,Neste-lataus Helsinki Malmi,00700 ,Neste MY Uusiutuva Lataus,2026-12-14 06:42:56.165000+00:00,6,6,True
+514b0d84cc27945289f2d103c9c52bb4,"Op Vallila, parkkitaso P2",00500,Plugit Finland Oy,2026-12-14 06:42:56.581000+00:00,103,103,True
+FI-ABC-639150478987082077,S-market Konala Helsinki,00390,ABC,2026-12-14 06:43:00.339000+00:00,8,8,True
+FI-ABC-639150464591183813,S-market Torpparinmäki Helsinki,00690,ABC,2026-12-14 06:43:08.453000+00:00,8,8,True
+FI-ABC-639150468871312857,Ässäkeskus Marketparkki Vallila Helsinki -2.krs,00510,ABC,2026-12-14 06:43:13.255000+00:00,14,14,True
+cc92002e-98ce-4ace-a65a-b640bde87151,P2-P4,00520,eParking,2026-12-14 06:43:20.888000+00:00,132,132,True
+e0a85aa4b987154a2f05dab706cd1777,Viides Linja,00530,Plugit Finland Oy,2026-12-14 06:43:22.310000+00:00,2,2,True
+343975,KOy Ruosilantie 18,00100,Virta Global Finland,2026-12-14 06:43:23.750000+00:00,6,6,True
+b716446fc5ad3c6d853e4ca55710876e,K-Citymarket Helsinki Easton (P1),00930,K Auto Oy,2026-12-14 06:43:25.129000+00:00,14,14,True
+b082135a-9f9f-40f0-b3e1-6478680ca801,Latauspaikat 22 kW,00580,eParking,2026-12-14 06:43:28.352000+00:00,200,200,True
+d4871f3030e297bd4628e047fee62c90,Biokeskus 2,00790,Plugit Finland Oy,2026-12-14 06:43:28.646000+00:00,5,5,True
+283464,Tietokuja 4,00330,Virta Global Finland,2026-12-14 06:43:28.701000+00:00,8,8,True
+316560,Soidinkuja 2krs,00700,Virta Global Finland,2026-12-14 06:43:29.359000+00:00,15,15,True
+a2c6cfe56dff8063b488b945110ffb86,K-Supermarket Mustapekka,00620,K Auto Oy,2026-12-14 06:43:35.696000+00:00,10,10,True
+4eff184aaaab8d7d0f9cfb59bc8984c4,Helsingin jäähalli eteläinen,00250,Plugit Finland Oy,2026-12-14 06:43:36.511000+00:00,8,8,True
